@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 639" width="1200" height="639" role="img" aria-labelledby="title desc">
+<title id="title">Primary languages across the collection</title>
+<desc id="desc">Each repository appears once. Java 579, TypeScript 389, Python 325, JavaScript 280, Go 254, C# 188, Other 257.</desc>
+<rect x="0.000" y="0.000" width="1200.000" height="639.000" rx="0" fill="#FFFFFF"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="42.00" y="59.00" font-size="34" fill="#13283B" font-weight="700" text-anchor="start">Primary languages across the collection</text>
+<text x="43.00" y="99.00" font-size="22" fill="#506479" font-weight="400" text-anchor="start">2,272 microservice repositories created from 2015 through September 25, 2026</text>
+<text x="615.00" y="158.00" font-size="21" fill="#506479" font-weight="600" text-anchor="start">GitHub primary language</text>
+<text x="1144.00" y="158.00" font-size="21" fill="#506479" font-weight="600" text-anchor="end">Repositories</text>
+<rect x="615.000" y="177.000" width="529.000" height="2.000" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 299.000,148.000 A 222,222 0 0,1 520.897,376.752 Z" fill="#254C8D" stroke="white" stroke-width="3"><title>Java — 579 repositories (25.48%)</title></path>
+<text x="397.80" y="282.17" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">25.5%</text>
+<rect x="615.000" y="201.000" width="21.000" height="21.000" rx="4" fill="#254C8D"/>
+<text x="654.00" y="220.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">Java</text>
+<text x="1144.00" y="220.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">579</text>
+<rect x="615.000" y="239.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 520.897,376.752 A 222,222 0 0,1 398.471,568.468 Z" fill="#007F76" stroke="white" stroke-width="3"><title>TypeScript — 389 repositories (17.12%)</title></path>
+<text x="415.00" y="452.08" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">17.1%</text>
+<rect x="615.000" y="259.000" width="21.000" height="21.000" rx="4" fill="#007F76"/>
+<text x="654.00" y="278.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">TypeScript</text>
+<text x="1144.00" y="278.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">389</text>
+<rect x="615.000" y="297.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 398.471,568.468 A 222,222 0 0,1 205.612,571.402 Z" fill="#F2BD48" stroke="white" stroke-width="3"><title>Python — 325 repositories (14.30%)</title></path>
+<text x="301.43" y="537.82" font-size="24" fill="#13283B" font-weight="700" text-anchor="middle">14.3%</text>
+<rect x="615.000" y="317.000" width="21.000" height="21.000" rx="4" fill="#F2BD48"/>
+<text x="654.00" y="336.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">Python</text>
+<text x="1144.00" y="336.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">325</text>
+<rect x="615.000" y="355.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 205.612,571.402 A 222,222 0 0,1 91.410,448.678 Z" fill="#7755A6" stroke="white" stroke-width="3"><title>JavaScript — 280 repositories (12.32%)</title></path>
+<text x="181.99" y="486.89" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">12.3%</text>
+<rect x="615.000" y="375.000" width="21.000" height="21.000" rx="4" fill="#7755A6"/>
+<text x="654.00" y="394.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">JavaScript</text>
+<text x="1144.00" y="394.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">280</text>
+<rect x="615.000" y="413.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 91.410,448.678 A 222,222 0 0,1 89.720,295.933 Z" fill="#DB644C" stroke="white" stroke-width="3"><title>Go — 254 repositories (11.18%)</title></path>
+<text x="139.17" y="379.77" font-size="24" fill="#151B29" font-weight="700" text-anchor="middle">11.2%</text>
+<rect x="615.000" y="433.000" width="21.000" height="21.000" rx="4" fill="#DB644C"/>
+<text x="654.00" y="452.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">Go</text>
+<text x="1144.00" y="452.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">254</text>
+<rect x="615.000" y="471.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 89.720,295.933 A 222,222 0 0,1 154.170,201.749 Z" fill="#73B9D6" stroke="white" stroke-width="3"><title>C# — 188 repositories (8.27%)</title></path>
+<text x="167.09" y="287.73" font-size="24" fill="#13283B" font-weight="700" text-anchor="middle">8.3%</text>
+<rect x="615.000" y="491.000" width="21.000" height="21.000" rx="4" fill="#73B9D6"/>
+<text x="654.00" y="510.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">C#</text>
+<text x="1144.00" y="510.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">188</text>
+<rect x="615.000" y="529.000" width="529.000" height="1.200" rx="0" fill="#DCE4EB"/>
+<path d="M 299,370 L 154.170,201.749 A 222,222 0 0,1 299.000,148.000 Z" fill="#C7D1DE" stroke="white" stroke-width="3"><title>Other — 257 repositories (11.31%)</title></path>
+<text x="243.39" y="228.15" font-size="24" fill="#13283B" font-weight="700" text-anchor="middle">11.3%</text>
+<rect x="615.000" y="549.000" width="21.000" height="21.000" rx="4" fill="#C7D1DE"/>
+<text x="654.00" y="568.00" font-size="25" fill="#13283B" font-weight="500" text-anchor="start">Other</text>
+<text x="1144.00" y="568.00" font-size="26" fill="#13283B" font-weight="650" text-anchor="end">257</text>
+</g></svg>
